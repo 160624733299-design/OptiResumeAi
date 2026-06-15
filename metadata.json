@@ -1,0 +1,6 @@
+{
+  "name": "Resume Analyzer & ATS Optimizer",
+  "description": "An AI-powered system that analyzes resumes against ATS algorithms, highlights keyword skill gaps, calculates recruiter readability, and provides customized career roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
